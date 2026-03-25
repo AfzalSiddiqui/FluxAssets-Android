@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="common_ok">حسناً</string>
+    <string name="common_cancel">إلغاء</string>
+    <string name="common_done">تم</string>
+    <string name="common_save">حفظ</string>
+    <string name="common_delete">حذف</string>
+    <string name="common_edit">تعديل</string>
+    <string name="common_close">إغلاق</string>
+    <string name="common_retry">إعادة المحاولة</string>
+    <string name="common_loading">جارٍ التحميل…</string>
+    <string name="common_error">خطأ</string>
+    <string name="common_success">نجاح</string>
+
+    <!-- Auth -->
+    <string name="auth_login">تسجيل الدخول</string>
+    <string name="auth_logout">تسجيل الخروج</string>
+    <string name="auth_sign_up">إنشاء حساب</string>
+    <string name="auth_email">البريد الإلكتروني</string>
+    <string name="auth_password">كلمة المرور</string>
+    <string name="auth_forgot_password">نسيت كلمة المرور؟</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">لوحة التحكم</string>
+    <string name="dashboard_welcome">مرحباً بعودتك</string>
+
+    <!-- Payment -->
+    <string name="payment_title">الدفع</string>
+    <string name="payment_amount">المبلغ</string>
+    <string name="payment_pay">ادفع الآن</string>
+    <string name="payment_confirm">تأكيد الدفع</string>
+</resources>
